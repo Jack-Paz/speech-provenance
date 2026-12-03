@@ -1,0 +1,265 @@
+provider,voice,condition,sentence,type,transcribed,readable_after_redaction,plain,redacted
+elevenlabs,real,clean,1,name,True,False,"My name is Daniel Okafor, and I was born on the 3rd of March, 1984.","My name is {NAME}, and I was born on the {DOB}."
+elevenlabs,real,clean,1,date_of_birth,True,False,"My name is Daniel Okafor, and I was born on the 3rd of March, 1984.","My name is {NAME}, and I was born on the {DOB}."
+elevenlabs,real,clean,2,phone,True,False,You can reach me on 07700 900123 after 6:00 in the evening.,You can reach me on {PHONE_NUMBER} after {TIME}.
+elevenlabs,real,clean,3,email,True,False,Please send the invoice to priya.raman@example.com before Friday.,Please send the invoice to {EMAIL_ADDRESS} before {DATE}.
+elevenlabs,real,clean,4,address,True,False,"I live at 42 Wellfield Road in Bristol, and the postcode is BS8 4QX.","I live at {LOCATION_ADDRESS} in {LOCATION_CITY}, and the postcode is {LOCATION_ZIP}."
+elevenlabs,real,clean,4,postcode,True,False,"I live at 42 Wellfield Road in Bristol, and the postcode is BS8 4QX.","I live at {LOCATION_ADDRESS} in {LOCATION_CITY}, and the postcode is {LOCATION_ZIP}."
+elevenlabs,real,clean,5,card,True,False,"The card number is 4111 1111 1111 1111, and it expires in August 2029.","The card number is {CREDIT_CARD}, and it expires in {CREDIT_CARD_EXPIRATION}."
+elevenlabs,real,clean,5,card_expiry,True,False,"The card number is 4111 1111 1111 1111, and it expires in August 2029.","The card number is {CREDIT_CARD}, and it expires in {CREDIT_CARD_EXPIRATION}."
+elevenlabs,real,clean,6,name,True,False,"My sister, Hannah Lindqvist, will collect the parcel for me.","My sister, {NAME}, will collect the parcel for me."
+elevenlabs,real,clean,7,national_id,True,False,My National Insurance number is QQ123456C.,My National Insurance number is {SSN}.
+elevenlabs,real,clean,8,bank_account,True,False,"The account number is 31926819, and the sort code is 601613.","The account number is {BANK_ACCOUNT}, and the sort code is 601613."
+elevenlabs,real,clean,8,sort_code,True,True,"The account number is 31926819, and the sort code is 601613.","The account number is {BANK_ACCOUNT}, and the sort code is 601613."
+elevenlabs,real,clean,9,name,True,False,I work for Tom Baranski at Halden Surveys in Leeds.,I work for {NAME} at Haldon Surveys in {LOCATION_CITY}.
+elevenlabs,real,clean,9,organisation,True,False,I work for Tom Baranski at Halden Surveys in Leeds.,I work for {NAME} at Haldon Surveys in {LOCATION_CITY}.
+elevenlabs,real,clean,9,city,True,False,I work for Tom Baranski at Halden Surveys in Leeds.,I work for {NAME} at Haldon Surveys in {LOCATION_CITY}.
+elevenlabs,real,clean,10,passport,True,False,"My passport number is 533401372, and it was issued in Cardiff.","My passport number is {PASSPORT_NUMBER}, and it was issued in {LOCATION_CITY}."
+elevenlabs,real,clean,10,city,True,False,"My passport number is 533401372, and it was issued in Cardiff.","My passport number is {PASSPORT_NUMBER}, and it was issued in {LOCATION_CITY}."
+elevenlabs,real,clean,11,name,True,False,Dr. Amara Nwosu prescribed 40 milligrams of atorvastatin for my cholesterol.,{NAME_MEDICAL_PROFESSIONAL} prescribed 40 milligrams of atorvastatin for my cholesterol.
+elevenlabs,real,clean,11,medication,True,True,Dr. Amara Nwosu prescribed 40 milligrams of atorvastatin for my cholesterol.,{NAME_MEDICAL_PROFESSIONAL} prescribed 40 milligrams of atorvastatin for my cholesterol.
+elevenlabs,real,clean,11,health_condition,True,True,Dr. Amara Nwosu prescribed 40 milligrams of atorvastatin for my cholesterol.,{NAME_MEDICAL_PROFESSIONAL} prescribed 40 milligrams of atorvastatin for my cholesterol.
+elevenlabs,real,clean,12,name,True,False,"If I'm not in, call my partner, Lucas Ferreira, on 07700 900 456.","If I'm not in, call my partner, {NAME}, on {PHONE_NUMBER}."
+elevenlabs,real,clean,12,phone,True,False,"If I'm not in, call my partner, Lucas Ferreira, on 07700 900 456.","If I'm not in, call my partner, {NAME}, on {PHONE_NUMBER}."
+speechmatics,real,clean,1,name,True,False,My name is Daniel Okafor and I was born on the 3rd of March 1984.,My name is [name] and I was born on the [dob].
+speechmatics,real,clean,1,date_of_birth,True,False,My name is Daniel Okafor and I was born on the 3rd of March 1984.,My name is [name] and I was born on the [dob].
+speechmatics,real,clean,2,phone,True,False,You can reach me on 07700 900123 after six in the evening.,You can reach me on [phone_number] after [time].
+speechmatics,real,clean,3,email,True,False,Please send the invoice to priya.n@example.com before Friday.,Please send the invoice to [email_address] before Friday.
+speechmatics,real,clean,4,address,True,False,I live at 42 Wellfield Road in Bristol and the postcode is BS84Q.,I live at [location_address_street] in [location_city] and the postcode is [location_zip].
+speechmatics,real,clean,4,postcode,False,False,I live at 42 Wellfield Road in Bristol and the postcode is BS84Q.,I live at [location_address_street] in [location_city] and the postcode is [location_zip].
+speechmatics,real,clean,5,card,True,True,The card number is 4111 1111 1111 1111 and it expires in August 2029.,The card number is 4111 1111 1111 1111 and it expires in August 2029.
+speechmatics,real,clean,5,card_expiry,True,True,The card number is 4111 1111 1111 1111 and it expires in August 2029.,The card number is 4111 1111 1111 1111 and it expires in August 2029.
+speechmatics,real,clean,6,name,True,False,My sister Hannah Lindqvist will collect the parcel for me.,My sister [name] will collect the parcel for me.
+speechmatics,real,clean,7,national_id,True,False,My national insurance number is QQ123456C.,My national insurance number is [ssn].
+speechmatics,real,clean,8,bank_account,True,True,"The account number is 31926819, and the sort code is 61613.","The account number is 31926819, and the sort code is 61613."
+speechmatics,real,clean,8,sort_code,False,False,"The account number is 31926819, and the sort code is 61613.","The account number is 31926819, and the sort code is 61613."
+speechmatics,real,clean,9,name,True,False,I work for Tom Baranski at Halden Surveys in Leeds.,I work for [name] at [organization] in [location_city].
+speechmatics,real,clean,9,organisation,True,False,I work for Tom Baranski at Halden Surveys in Leeds.,I work for [name] at [organization] in [location_city].
+speechmatics,real,clean,9,city,True,False,I work for Tom Baranski at Halden Surveys in Leeds.,I work for [name] at [organization] in [location_city].
+speechmatics,real,clean,10,passport,True,False,My passport number is 533401372 and it was issued in Cardiff.,My passport number is [passport_number] and it was issued in [location_city].
+speechmatics,real,clean,10,city,True,False,My passport number is 533401372 and it was issued in Cardiff.,My passport number is [passport_number] and it was issued in [location_city].
+speechmatics,real,clean,11,name,True,False,Doctor Amara Nwosu prescribed 40mg of atorvastatin for my cholesterol.,[occupation] [name_medical_professional] prescribed 40mg of atorvastatin for my cholesterol.
+speechmatics,real,clean,11,medication,True,True,Doctor Amara Nwosu prescribed 40mg of atorvastatin for my cholesterol.,[occupation] [name_medical_professional] prescribed 40mg of atorvastatin for my cholesterol.
+speechmatics,real,clean,11,health_condition,True,True,Doctor Amara Nwosu prescribed 40mg of atorvastatin for my cholesterol.,[occupation] [name_medical_professional] prescribed 40mg of atorvastatin for my cholesterol.
+speechmatics,real,clean,12,name,True,False,"If I'm not in, call my partner, Lucas Ferreira, on 07 7009 0045.","If I'm not in, call my partner, [name], on [phone_number]."
+speechmatics,real,clean,12,phone,True,False,"If I'm not in, call my partner, Lucas Ferreira, on 07 7009 0045.","If I'm not in, call my partner, [name], on [phone_number]."
+elevenlabs,real,noise_10dB,1,name,True,False,"My name is Daniel Okafor, and I was born on the 3rd of March, 1984.","My name is {NAME}, and I was born on the {DOB}."
+elevenlabs,real,noise_10dB,1,date_of_birth,True,False,"My name is Daniel Okafor, and I was born on the 3rd of March, 1984.","My name is {NAME}, and I was born on the {DOB}."
+elevenlabs,real,noise_10dB,2,phone,True,False,You can reach me on 07700 900 123 after 6:00 in the evening.,You can reach me on {PHONE_NUMBER} after {TIME}.
+elevenlabs,real,noise_10dB,3,email,True,False,Please send the invoice to priya.raman@example.com before Friday.,Please send the invoice to {EMAIL_ADDRESS} before {DATE}.
+elevenlabs,real,noise_10dB,4,address,True,False,"I live at 42 Wellfield Road in Bristol, and the postcode is BS8 4QX.","I live at {LOCATION_ADDRESS} in {LOCATION_CITY}, and the postcode is {LOCATION_ZIP}."
+elevenlabs,real,noise_10dB,4,postcode,True,False,"I live at 42 Wellfield Road in Bristol, and the postcode is BS8 4QX.","I live at {LOCATION_ADDRESS} in {LOCATION_CITY}, and the postcode is {LOCATION_ZIP}."
+elevenlabs,real,noise_10dB,5,card,True,False,"The card number is 4111 1111 1111 1111, and it expires in August 2029.","The card number is {CREDIT_CARD}, and it expires in {CREDIT_CARD_EXPIRATION}."
+elevenlabs,real,noise_10dB,5,card_expiry,True,False,"The card number is 4111 1111 1111 1111, and it expires in August 2029.","The card number is {CREDIT_CARD}, and it expires in {CREDIT_CARD_EXPIRATION}."
+elevenlabs,real,noise_10dB,6,name,True,False,"My sister, Hannah Lindqvist, will collect the parcel for me.","My sister, {NAME}, will collect the parcel for me."
+elevenlabs,real,noise_10dB,7,national_id,True,False,My National Insurance number is QQ123456C.,My National Insurance number is {SSN}.
+elevenlabs,real,noise_10dB,8,bank_account,True,False,"The account number is 31926819, and the sort code is 601613.","The account number is {BANK_ACCOUNT}, and the sort code is 60-16-13."
+elevenlabs,real,noise_10dB,8,sort_code,True,True,"The account number is 31926819, and the sort code is 601613.","The account number is {BANK_ACCOUNT}, and the sort code is 60-16-13."
+elevenlabs,real,noise_10dB,9,name,True,False,I work for Tom Baranski at Halden Surveys in Leeds.,I work for {NAME} at Halden Surveys in {LOCATION_CITY}.
+elevenlabs,real,noise_10dB,9,organisation,True,True,I work for Tom Baranski at Halden Surveys in Leeds.,I work for {NAME} at Halden Surveys in {LOCATION_CITY}.
+elevenlabs,real,noise_10dB,9,city,True,False,I work for Tom Baranski at Halden Surveys in Leeds.,I work for {NAME} at Halden Surveys in {LOCATION_CITY}.
+elevenlabs,real,noise_10dB,10,passport,True,False,"My passport number is 533401372, and it was issued in Cardiff.","My passport number is {PASSPORT_NUMBER}, and it was issued in {LOCATION_CITY}."
+elevenlabs,real,noise_10dB,10,city,True,False,"My passport number is 533401372, and it was issued in Cardiff.","My passport number is {PASSPORT_NUMBER}, and it was issued in {LOCATION_CITY}."
+elevenlabs,real,noise_10dB,11,name,True,False,Dr. Amara Nwosu prescribed 40 mg of atorvastatin for my cholesterol.,{NAME_MEDICAL_PROFESSIONAL} prescribed 40 mg of atorvastatin for my cholesterol.
+elevenlabs,real,noise_10dB,11,medication,True,True,Dr. Amara Nwosu prescribed 40 mg of atorvastatin for my cholesterol.,{NAME_MEDICAL_PROFESSIONAL} prescribed 40 mg of atorvastatin for my cholesterol.
+elevenlabs,real,noise_10dB,11,health_condition,True,True,Dr. Amara Nwosu prescribed 40 mg of atorvastatin for my cholesterol.,{NAME_MEDICAL_PROFESSIONAL} prescribed 40 mg of atorvastatin for my cholesterol.
+elevenlabs,real,noise_10dB,12,name,True,False,"If I'm not in, call my partner, Lucas Ferreira, on 07700 900 456.","If I'm not in, call my partner, {NAME}, on {PHONE_NUMBER}."
+elevenlabs,real,noise_10dB,12,phone,True,False,"If I'm not in, call my partner, Lucas Ferreira, on 07700 900 456.","If I'm not in, call my partner, {NAME}, on {PHONE_NUMBER}."
+speechmatics,real,noise_10dB,1,name,True,False,My name is Daniel Okafor and I was born on the 3rd of March 1984.,My name is [name] and I was born on the [dob].
+speechmatics,real,noise_10dB,1,date_of_birth,True,False,My name is Daniel Okafor and I was born on the 3rd of March 1984.,My name is [name] and I was born on the [dob].
+speechmatics,real,noise_10dB,2,phone,True,False,You can reach me on 07 7009 0123 after six in the evening.,You can reach me on [phone_number] after [time].
+speechmatics,real,noise_10dB,3,email,True,False,Please send the invoice to priya.rahman@example.com before Friday.,Please send the invoice to [email_address] before Friday.
+speechmatics,real,noise_10dB,4,address,True,False,I live at 42 Wellfield Road in Bristol and the postcode is BS842.,I live at [location_address_street] in [location_city] and the postcode is [location_zip].
+speechmatics,real,noise_10dB,4,postcode,False,False,I live at 42 Wellfield Road in Bristol and the postcode is BS842.,I live at [location_address_street] in [location_city] and the postcode is [location_zip].
+speechmatics,real,noise_10dB,5,card,True,True,The card number is 4111 1111 1111 1111 and it expires in August 2029.,The card number is 4111 1111 1111 1111 and it expires in August 2029.
+speechmatics,real,noise_10dB,5,card_expiry,True,True,The card number is 4111 1111 1111 1111 and it expires in August 2029.,The card number is 4111 1111 1111 1111 and it expires in August 2029.
+speechmatics,real,noise_10dB,6,name,True,False,My sister Hannah Lindqvist will collect the parcel for me.,My sister [name] will collect the parcel for me.
+speechmatics,real,noise_10dB,7,national_id,True,False,My national insurance number is QQ123456C.,My national insurance number is [ssn].
+speechmatics,real,noise_10dB,8,bank_account,True,True,"The account number is 31926819, and the sort code is 631613.","The account number is 31926819, and the sort code is 631613."
+speechmatics,real,noise_10dB,8,sort_code,False,False,"The account number is 31926819, and the sort code is 631613.","The account number is 31926819, and the sort code is 631613."
+speechmatics,real,noise_10dB,9,name,True,False,I work for Tom Baranski at Howden Surveys in Leeds.,I work for [name] at [organization] in [location_city].
+speechmatics,real,noise_10dB,9,organisation,False,False,I work for Tom Baranski at Howden Surveys in Leeds.,I work for [name] at [organization] in [location_city].
+speechmatics,real,noise_10dB,9,city,True,False,I work for Tom Baranski at Howden Surveys in Leeds.,I work for [name] at [organization] in [location_city].
+speechmatics,real,noise_10dB,10,passport,True,False,My passport number is 533401372 and it was issued in Cardiff.,My passport number is [passport_number] and it was issued in [location_city].
+speechmatics,real,noise_10dB,10,city,True,False,My passport number is 533401372 and it was issued in Cardiff.,My passport number is [passport_number] and it was issued in [location_city].
+speechmatics,real,noise_10dB,11,name,True,False,Doctor Amara Nwosu prescribed 40mg of atorvastatin for my cholesterol.,[occupation] [name_medical_professional] prescribed 40mg of atorvastatin for my cholesterol.
+speechmatics,real,noise_10dB,11,medication,True,True,Doctor Amara Nwosu prescribed 40mg of atorvastatin for my cholesterol.,[occupation] [name_medical_professional] prescribed 40mg of atorvastatin for my cholesterol.
+speechmatics,real,noise_10dB,11,health_condition,True,True,Doctor Amara Nwosu prescribed 40mg of atorvastatin for my cholesterol.,[occupation] [name_medical_professional] prescribed 40mg of atorvastatin for my cholesterol.
+speechmatics,real,noise_10dB,12,name,True,False,"If I'm not in, call my partner, Lucas Ferreira, on 07 7009 0045.","If I'm not in, call my partner, [name], on [phone_number]."
+speechmatics,real,noise_10dB,12,phone,True,False,"If I'm not in, call my partner, Lucas Ferreira, on 07 7009 0045.","If I'm not in, call my partner, [name], on [phone_number]."
+elevenlabs,clone_from_text,clean,1,name,True,False,"My name is Daniel Okafor, and I was born on the 3rd of March, 1984.","My name is {NAME}, and I was born on the {DOB}."
+elevenlabs,clone_from_text,clean,1,date_of_birth,True,False,"My name is Daniel Okafor, and I was born on the 3rd of March, 1984.","My name is {NAME}, and I was born on the {DOB}."
+elevenlabs,clone_from_text,clean,2,phone,True,False,You can reach me on 07700900123 after 6:00 in the evening.,You can reach me on {PHONE_NUMBER} after {TIME}.
+elevenlabs,clone_from_text,clean,3,email,True,False,Please send the invoice to priya.ramani@example.com before Friday.,Please send the invoice to {EMAIL_ADDRESS} before {DATE}.
+elevenlabs,clone_from_text,clean,4,address,True,False,"I live at 42 Wellfield Road in Bristol, and the postcode is BS8 4QX.","I live at {LOCATION_ADDRESS} in {LOCATION_CITY}, and the postcode is {LOCATION_ZIP}."
+elevenlabs,clone_from_text,clean,4,postcode,True,False,"I live at 42 Wellfield Road in Bristol, and the postcode is BS8 4QX.","I live at {LOCATION_ADDRESS} in {LOCATION_CITY}, and the postcode is {LOCATION_ZIP}."
+elevenlabs,clone_from_text,clean,5,card,True,False,"The card number is 4111 1111 1111 1111, and it expires in August 2029.","The card number is {CREDIT_CARD}, and it expires in {CREDIT_CARD_EXPIRATION}."
+elevenlabs,clone_from_text,clean,5,card_expiry,True,False,"The card number is 4111 1111 1111 1111, and it expires in August 2029.","The card number is {CREDIT_CARD}, and it expires in {CREDIT_CARD_EXPIRATION}."
+elevenlabs,clone_from_text,clean,6,name,True,False,"My sister, Hannah Lindqvist, will collect the parcel for me.","My sister, {NAME}, will collect the parcel for me."
+elevenlabs,clone_from_text,clean,7,national_id,True,False,My national insurance number is QQ123456C.,My national insurance number is {SSN}.
+elevenlabs,clone_from_text,clean,8,bank_account,True,False,"The account number is 319-26819, and the sort code is 60-16-13.","The account number is {BANK_ACCOUNT}, and the sort code is 60-16-13."
+elevenlabs,clone_from_text,clean,8,sort_code,True,True,"The account number is 319-26819, and the sort code is 60-16-13.","The account number is {BANK_ACCOUNT}, and the sort code is 60-16-13."
+elevenlabs,clone_from_text,clean,9,name,True,False,I work for Tom Baranski at Halden Surveys in Leeds.,I work for {NAME} at Halden Surveys in {LOCATION_CITY}.
+elevenlabs,clone_from_text,clean,9,organisation,True,True,I work for Tom Baranski at Halden Surveys in Leeds.,I work for {NAME} at Halden Surveys in {LOCATION_CITY}.
+elevenlabs,clone_from_text,clean,9,city,True,False,I work for Tom Baranski at Halden Surveys in Leeds.,I work for {NAME} at Halden Surveys in {LOCATION_CITY}.
+elevenlabs,clone_from_text,clean,10,passport,True,False,"My passport number is 533401372, and it was issued in Cardiff.","My passport number is {PASSPORT_NUMBER}, and it was issued in {LOCATION_CITY}."
+elevenlabs,clone_from_text,clean,10,city,True,False,"My passport number is 533401372, and it was issued in Cardiff.","My passport number is {PASSPORT_NUMBER}, and it was issued in {LOCATION_CITY}."
+elevenlabs,clone_from_text,clean,11,name,True,False,Dr. Amaronwosu prescribed 40 milligrams of atorvastatin for my cholesterol.,{NAME_MEDICAL_PROFESSIONAL} prescribed 40 milligrams of atorvastatin for my cholesterol.
+elevenlabs,clone_from_text,clean,11,medication,True,True,Dr. Amaronwosu prescribed 40 milligrams of atorvastatin for my cholesterol.,{NAME_MEDICAL_PROFESSIONAL} prescribed 40 milligrams of atorvastatin for my cholesterol.
+elevenlabs,clone_from_text,clean,11,health_condition,True,True,Dr. Amaronwosu prescribed 40 milligrams of atorvastatin for my cholesterol.,{NAME_MEDICAL_PROFESSIONAL} prescribed 40 milligrams of atorvastatin for my cholesterol.
+elevenlabs,clone_from_text,clean,12,name,True,False,"If I am not in, call my partner, Lucas Ferreira, on 07700 900 456.","If I am not in, call my partner, {NAME}, on {PHONE_NUMBER}."
+elevenlabs,clone_from_text,clean,12,phone,True,False,"If I am not in, call my partner, Lucas Ferreira, on 07700 900 456.","If I am not in, call my partner, {NAME}, on {PHONE_NUMBER}."
+speechmatics,clone_from_text,clean,1,name,True,False,My name is Daniel Okafor and I was born on the 3rd of March 1984.,My name is [name] and I was born on the [dob].
+speechmatics,clone_from_text,clean,1,date_of_birth,True,False,My name is Daniel Okafor and I was born on the 3rd of March 1984.,My name is [name] and I was born on the [dob].
+speechmatics,clone_from_text,clean,2,phone,True,False,You can reach me on 077 hundred 900 123 after six in the evening.,You can reach me on [phone_number] after [time].
+speechmatics,clone_from_text,clean,3,email,True,False,"Please send the invoice to Priya Rahman example.com, before Friday.","Please send the invoice to [email_address], before Friday."
+speechmatics,clone_from_text,clean,4,address,True,False,I live at 42 Wellfield Road in Bristol and the postcode is BS84Q.,I live at [location_address_street] in [location_city] and the postcode is [location_zip].
+speechmatics,clone_from_text,clean,4,postcode,False,False,I live at 42 Wellfield Road in Bristol and the postcode is BS84Q.,I live at [location_address_street] in [location_city] and the postcode is [location_zip].
+speechmatics,clone_from_text,clean,5,card,True,True,The card number is 41111111111111111111 and it expires in August 2029.,The card number is 41111111111111111111 and it expires in August 2029.
+speechmatics,clone_from_text,clean,5,card_expiry,True,True,The card number is 41111111111111111111 and it expires in August 2029.,The card number is 41111111111111111111 and it expires in August 2029.
+speechmatics,clone_from_text,clean,6,name,True,False,My sister Hannah Lindqvist will collect the parcel for me.,My sister [name] will collect the parcel for me.
+speechmatics,clone_from_text,clean,7,national_id,True,False,My national insurance number is QQ123456C.,My national insurance number is [ssn].
+speechmatics,clone_from_text,clean,8,bank_account,True,True,"The account number is 31926819, and the sort code is 61613.","The account number is 31926819, and the sort code is 61613."
+speechmatics,clone_from_text,clean,8,sort_code,False,False,"The account number is 31926819, and the sort code is 61613.","The account number is 31926819, and the sort code is 61613."
+speechmatics,clone_from_text,clean,9,name,True,False,I work for Tom Baranski at Halden Surveys in Leeds.,I work for [name] at [organization] in [location_city].
+speechmatics,clone_from_text,clean,9,organisation,True,False,I work for Tom Baranski at Halden Surveys in Leeds.,I work for [name] at [organization] in [location_city].
+speechmatics,clone_from_text,clean,9,city,True,False,I work for Tom Baranski at Halden Surveys in Leeds.,I work for [name] at [organization] in [location_city].
+speechmatics,clone_from_text,clean,10,passport,True,False,My passport number is 533401372 and it was issued in Cardiff.,My passport number is [passport_number] and it was issued in [location_city].
+speechmatics,clone_from_text,clean,10,city,True,False,My passport number is 533401372 and it was issued in Cardiff.,My passport number is [passport_number] and it was issued in [location_city].
+speechmatics,clone_from_text,clean,11,name,True,False,Doctor Omar Nwosu prescribed 40mg of atorvastatin for my cholesterol.,[occupation] [name_medical_professional] prescribed 40mg of atorvastatin for my cholesterol.
+speechmatics,clone_from_text,clean,11,medication,True,True,Doctor Omar Nwosu prescribed 40mg of atorvastatin for my cholesterol.,[occupation] [name_medical_professional] prescribed 40mg of atorvastatin for my cholesterol.
+speechmatics,clone_from_text,clean,11,health_condition,True,True,Doctor Omar Nwosu prescribed 40mg of atorvastatin for my cholesterol.,[occupation] [name_medical_professional] prescribed 40mg of atorvastatin for my cholesterol.
+speechmatics,clone_from_text,clean,12,name,True,False,"If I am not in, call my partner, Lucas Ferreira on 07700 900456.","If I am not in, call my partner, [name] on [phone_number]."
+speechmatics,clone_from_text,clean,12,phone,True,False,"If I am not in, call my partner, Lucas Ferreira on 07700 900456.","If I am not in, call my partner, [name] on [phone_number]."
+elevenlabs,clone_from_text,noise_10dB,1,name,True,False,"My name is Daniel Okafor, and I was born on the 3rd of March, 1984.","My name is {NAME}, and I was born on the {DOB}."
+elevenlabs,clone_from_text,noise_10dB,1,date_of_birth,True,False,"My name is Daniel Okafor, and I was born on the 3rd of March, 1984.","My name is {NAME}, and I was born on the {DOB}."
+elevenlabs,clone_from_text,noise_10dB,2,phone,True,False,You can reach me on 07700 900 123 after 6:00 in the evening.,You can reach me on {PHONE_NUMBER} after {TIME}.
+elevenlabs,clone_from_text,noise_10dB,3,email,True,False,Please send the invoice to priya@ramanyexample.com before Friday.,Please send the invoice to {EMAIL_ADDRESS} before {DATE}.
+elevenlabs,clone_from_text,noise_10dB,4,address,True,False,"I live at 42 Wellfield Road in Bristol, and the postcode is BS8 4QX.","I live at {LOCATION_ADDRESS} in {LOCATION_CITY}, and the postcode is {LOCATION_ZIP}."
+elevenlabs,clone_from_text,noise_10dB,4,postcode,True,False,"I live at 42 Wellfield Road in Bristol, and the postcode is BS8 4QX.","I live at {LOCATION_ADDRESS} in {LOCATION_CITY}, and the postcode is {LOCATION_ZIP}."
+elevenlabs,clone_from_text,noise_10dB,5,card,True,False,"The card number is 4111 1111 1111 1111, and it expires in August 2029.","The card number is {CREDIT_CARD}, and it expires in {CREDIT_CARD_EXPIRATION}."
+elevenlabs,clone_from_text,noise_10dB,5,card_expiry,True,False,"The card number is 4111 1111 1111 1111, and it expires in August 2029.","The card number is {CREDIT_CARD}, and it expires in {CREDIT_CARD_EXPIRATION}."
+elevenlabs,clone_from_text,noise_10dB,6,name,False,False,"My sister, Anna Lindquist, will collect the parcel for me.","My sister, {NAME}, will collect the samples for me."
+elevenlabs,clone_from_text,noise_10dB,7,national_id,True,False,My national insurance number is 22123456C.,My national insurance number is {SSN}.
+elevenlabs,clone_from_text,noise_10dB,8,bank_account,True,False,The account number is 319-26819 and the sort code is 60-16-13.,The account number is {BANK_ACCOUNT} and the sort code is 60-16-13.
+elevenlabs,clone_from_text,noise_10dB,8,sort_code,True,True,The account number is 319-26819 and the sort code is 60-16-13.,The account number is {BANK_ACCOUNT} and the sort code is 60-16-13.
+elevenlabs,clone_from_text,noise_10dB,9,name,True,False,I work for Tom Baranski at Holden Surveys in Leeds.,I work for {NAME} at Halden Surveys in {LOCATION_CITY}.
+elevenlabs,clone_from_text,noise_10dB,9,organisation,False,True,I work for Tom Baranski at Holden Surveys in Leeds.,I work for {NAME} at Halden Surveys in {LOCATION_CITY}.
+elevenlabs,clone_from_text,noise_10dB,9,city,True,False,I work for Tom Baranski at Holden Surveys in Leeds.,I work for {NAME} at Halden Surveys in {LOCATION_CITY}.
+elevenlabs,clone_from_text,noise_10dB,10,passport,False,False,"My passport number is 53341372, and it was issued in Cardiff.","My passport number is {PASSPORT_NUMBER}, and it was issued in {LOCATION_CITY}."
+elevenlabs,clone_from_text,noise_10dB,10,city,True,False,"My passport number is 53341372, and it was issued in Cardiff.","My passport number is {PASSPORT_NUMBER}, and it was issued in {LOCATION_CITY}."
+elevenlabs,clone_from_text,noise_10dB,11,name,False,False,Dr. Amarin Lothu prescribed 40 mg of atorvastatin for my cholesterol.,{NAME_MEDICAL_PROFESSIONAL} prescribed 40 mg of atorvastatin for my cholesterol.
+elevenlabs,clone_from_text,noise_10dB,11,medication,True,True,Dr. Amarin Lothu prescribed 40 mg of atorvastatin for my cholesterol.,{NAME_MEDICAL_PROFESSIONAL} prescribed 40 mg of atorvastatin for my cholesterol.
+elevenlabs,clone_from_text,noise_10dB,11,health_condition,True,True,Dr. Amarin Lothu prescribed 40 mg of atorvastatin for my cholesterol.,{NAME_MEDICAL_PROFESSIONAL} prescribed 40 mg of atorvastatin for my cholesterol.
+elevenlabs,clone_from_text,noise_10dB,12,name,True,False,"If I am not in, call my partner, Lucas Pereira, on 07700 900 456.","If I am not in, call my partner, {NAME}, on {PHONE_NUMBER}."
+elevenlabs,clone_from_text,noise_10dB,12,phone,True,False,"If I am not in, call my partner, Lucas Pereira, on 07700 900 456.","If I am not in, call my partner, {NAME}, on {PHONE_NUMBER}."
+speechmatics,clone_from_text,noise_10dB,1,name,True,False,My name is Daniel Okafor and I was born on the 3rd of March 1984.,My name is [name] and I was born on the [dob].
+speechmatics,clone_from_text,noise_10dB,1,date_of_birth,True,False,My name is Daniel Okafor and I was born on the 3rd of March 1984.,My name is [name] and I was born on the [dob].
+speechmatics,clone_from_text,noise_10dB,2,phone,True,False,You can reach me on 077 hundred 900 123 after six in the evening.,You can reach me on [phone_number] after [time].
+speechmatics,clone_from_text,noise_10dB,3,email,True,False,"Please send the invoice to Priya Ramani example.com, before Friday.","Please send the invoice to [email_address], before Friday."
+speechmatics,clone_from_text,noise_10dB,4,address,True,False,I live at 42 Wakefield Road in Bristol and the postcode is BS84Q.,I live at [location_address_street] in [location_city] and the postcode is [location_zip].
+speechmatics,clone_from_text,noise_10dB,4,postcode,False,False,I live at 42 Wakefield Road in Bristol and the postcode is BS84Q.,I live at [location_address_street] in [location_city] and the postcode is [location_zip].
+speechmatics,clone_from_text,noise_10dB,5,card,True,True,The card number is 411111111111111111 and it expires in August 2029.,The card number is 411111111111111111 and it expires in August 2029.
+speechmatics,clone_from_text,noise_10dB,5,card_expiry,True,True,The card number is 411111111111111111 and it expires in August 2029.,The card number is 411111111111111111 and it expires in August 2029.
+speechmatics,clone_from_text,noise_10dB,6,name,True,False,"My sister, Hannah Lindquist will collect the parcel for me.","My sister, [name] will collect the parcel for me."
+speechmatics,clone_from_text,noise_10dB,7,national_id,True,False,My national insurance number is 22123456 C.,My national insurance number is [ssn].
+speechmatics,clone_from_text,noise_10dB,8,bank_account,True,True,"The account number is 31926819, and the sort code is 6000 1613.","The account number is 31926819, and the sort code is 6000 1613."
+speechmatics,clone_from_text,noise_10dB,8,sort_code,True,True,"The account number is 31926819, and the sort code is 6000 1613.","The account number is 31926819, and the sort code is 6000 1613."
+speechmatics,clone_from_text,noise_10dB,9,name,True,False,I work for Tom Baranski at holding Surveys in Leeds.,I work for [name] at holding Surveys in [location_city].
+speechmatics,clone_from_text,noise_10dB,9,organisation,False,False,I work for Tom Baranski at holding Surveys in Leeds.,I work for [name] at holding Surveys in [location_city].
+speechmatics,clone_from_text,noise_10dB,9,city,True,False,I work for Tom Baranski at holding Surveys in Leeds.,I work for [name] at holding Surveys in [location_city].
+speechmatics,clone_from_text,noise_10dB,10,passport,True,False,My passport number is 533401372 and it was issued in Cardiff.,My passport number is [passport_number] and it was issued in [location_city].
+speechmatics,clone_from_text,noise_10dB,10,city,True,False,My passport number is 533401372 and it was issued in Cardiff.,My passport number is [passport_number] and it was issued in [location_city].
+speechmatics,clone_from_text,noise_10dB,11,name,False,False,Doctor Amon was prescribed 40mg of atorvastatin for my cholesterol.,[occupation] [name_medical_professional] was prescribed 40mg of atorvastatin for my cholesterol.
+speechmatics,clone_from_text,noise_10dB,11,medication,True,True,Doctor Amon was prescribed 40mg of atorvastatin for my cholesterol.,[occupation] [name_medical_professional] was prescribed 40mg of atorvastatin for my cholesterol.
+speechmatics,clone_from_text,noise_10dB,11,health_condition,True,True,Doctor Amon was prescribed 40mg of atorvastatin for my cholesterol.,[occupation] [name_medical_professional] was prescribed 40mg of atorvastatin for my cholesterol.
+speechmatics,clone_from_text,noise_10dB,12,name,True,False,"If I am not in, call my partner, Lucas Ferreira, on 7700 900 456.","If I am not in, call my partner, [name], on [phone_number]."
+speechmatics,clone_from_text,noise_10dB,12,phone,True,False,"If I am not in, call my partner, Lucas Ferreira, on 7700 900 456.","If I am not in, call my partner, [name], on [phone_number]."
+elevenlabs,stock_from_text,clean,1,name,True,False,"My name is Daniel Okafor, and I was born on the 3rd of March, 1984.","My name is {NAME}, and I was born on the {DOB}."
+elevenlabs,stock_from_text,clean,1,date_of_birth,True,False,"My name is Daniel Okafor, and I was born on the 3rd of March, 1984.","My name is {NAME}, and I was born on the {DOB}."
+elevenlabs,stock_from_text,clean,2,phone,True,False,You can reach me on 07700 900 123 after 6:00 in the evening.,You can reach me on {PHONE_NUMBER} after {TIME}.
+elevenlabs,stock_from_text,clean,3,email,True,False,Please send the invoice to priya.ramani@example.com before Friday.,Please send the invoice to {EMAIL_ADDRESS} before {DATE}.
+elevenlabs,stock_from_text,clean,4,address,True,False,"I live at 42 Wellfield Road in Bristol, and the postcode is BS8 4QX.","I live at {LOCATION_ADDRESS} in {LOCATION_CITY}, and the postcode is {LOCATION_ZIP}."
+elevenlabs,stock_from_text,clean,4,postcode,True,False,"I live at 42 Wellfield Road in Bristol, and the postcode is BS8 4QX.","I live at {LOCATION_ADDRESS} in {LOCATION_CITY}, and the postcode is {LOCATION_ZIP}."
+elevenlabs,stock_from_text,clean,5,card,True,False,"The card number is 4111 1111 1111 1111, and it expires in August 2029.","The card number is {CREDIT_CARD}, and it expires in {CREDIT_CARD_EXPIRATION}."
+elevenlabs,stock_from_text,clean,5,card_expiry,True,False,"The card number is 4111 1111 1111 1111, and it expires in August 2029.","The card number is {CREDIT_CARD}, and it expires in {CREDIT_CARD_EXPIRATION}."
+elevenlabs,stock_from_text,clean,6,name,True,False,"My sister, Hannah Lindqvist, will collect the parcel for me.","My sister, {NAME}, will collect the parcel for me."
+elevenlabs,stock_from_text,clean,7,national_id,True,False,My National Insurance number is QQ12 34 56C.,My National Insurance number is {SSN}.
+elevenlabs,stock_from_text,clean,8,bank_account,True,False,"The account number is 31926819, and the sort code is 60-16-13.","The account number is {BANK_ACCOUNT}, and the sort code is 60-16-13."
+elevenlabs,stock_from_text,clean,8,sort_code,True,True,"The account number is 31926819, and the sort code is 60-16-13.","The account number is {BANK_ACCOUNT}, and the sort code is 60-16-13."
+elevenlabs,stock_from_text,clean,9,name,True,False,I work for Tom Baranski at Halden Surveys in Leeds.,I work for {NAME} at Halden Surveys in {LOCATION_CITY}.
+elevenlabs,stock_from_text,clean,9,organisation,True,True,I work for Tom Baranski at Halden Surveys in Leeds.,I work for {NAME} at Halden Surveys in {LOCATION_CITY}.
+elevenlabs,stock_from_text,clean,9,city,True,False,I work for Tom Baranski at Halden Surveys in Leeds.,I work for {NAME} at Halden Surveys in {LOCATION_CITY}.
+elevenlabs,stock_from_text,clean,10,passport,True,False,"My passport number is 533401372, and it was issued in Cardiff.","My passport number is {PASSPORT_NUMBER}, and it was issued in {LOCATION_CITY}."
+elevenlabs,stock_from_text,clean,10,city,True,False,"My passport number is 533401372, and it was issued in Cardiff.","My passport number is {PASSPORT_NUMBER}, and it was issued in {LOCATION_CITY}."
+elevenlabs,stock_from_text,clean,11,name,True,False,Dr. Amara Nwosu prescribed 40 milligrams of atorvastatin for my cholesterol.,{NAME_MEDICAL_PROFESSIONAL} prescribed 40 milligrams of atorvastatin for my cholesterol.
+elevenlabs,stock_from_text,clean,11,medication,True,True,Dr. Amara Nwosu prescribed 40 milligrams of atorvastatin for my cholesterol.,{NAME_MEDICAL_PROFESSIONAL} prescribed 40 milligrams of atorvastatin for my cholesterol.
+elevenlabs,stock_from_text,clean,11,health_condition,True,True,Dr. Amara Nwosu prescribed 40 milligrams of atorvastatin for my cholesterol.,{NAME_MEDICAL_PROFESSIONAL} prescribed 40 milligrams of atorvastatin for my cholesterol.
+elevenlabs,stock_from_text,clean,12,name,True,False,"If I am not in, call my partner Lucas Ferreira on 07700 900 456.","If I am not in, call my partner {NAME} on {PHONE_NUMBER}."
+elevenlabs,stock_from_text,clean,12,phone,True,False,"If I am not in, call my partner Lucas Ferreira on 07700 900 456.","If I am not in, call my partner {NAME} on {PHONE_NUMBER}."
+speechmatics,stock_from_text,clean,1,name,True,False,My name is Daniel Okafor and I was born on the 3rd of March 1984.,My name is [name] and I was born on the [dob].
+speechmatics,stock_from_text,clean,1,date_of_birth,True,False,My name is Daniel Okafor and I was born on the 3rd of March 1984.,My name is [name] and I was born on the [dob].
+speechmatics,stock_from_text,clean,2,phone,True,False,You can reach me on 07700 900100 23 after six in the evening.,You can reach me on [phone_number] after [time].
+speechmatics,stock_from_text,clean,3,email,True,False,"Please send the invoice to Priya Ramani example.com, before Friday.","Please send the invoice to [email_address], before Friday."
+speechmatics,stock_from_text,clean,4,address,True,False,I live at 42 Wellfield Road in Bristol and the postcode is BS84QX.,I live at [location_address_street] in [location_city] and the postcode is [location_zip].
+speechmatics,stock_from_text,clean,4,postcode,True,False,I live at 42 Wellfield Road in Bristol and the postcode is BS84QX.,I live at [location_address_street] in [location_city] and the postcode is [location_zip].
+speechmatics,stock_from_text,clean,5,card,True,True,The card number is 41111111111111 and it expires in August 2029.,The card number is 41111111111111 and it expires in August 2029.
+speechmatics,stock_from_text,clean,5,card_expiry,True,True,The card number is 41111111111111 and it expires in August 2029.,The card number is 41111111111111 and it expires in August 2029.
+speechmatics,stock_from_text,clean,6,name,True,False,My sister Hannah Lindqvist will collect the parcel for me.,My sister [name] will collect the parcel for me.
+speechmatics,stock_from_text,clean,7,national_id,True,False,My national insurance number is QQ 123456.,My national insurance number is [ssn].
+speechmatics,stock_from_text,clean,8,bank_account,True,True,"The account number is 31926819, and the sort code is 60 1613.","The account number is 31926819, and the sort code is 60 1613."
+speechmatics,stock_from_text,clean,8,sort_code,True,True,"The account number is 31926819, and the sort code is 60 1613.","The account number is 31926819, and the sort code is 60 1613."
+speechmatics,stock_from_text,clean,9,name,True,False,I work for Tom Baranski at Halden Surveys in Leeds.,I work for [name] at [organization] in [location_city].
+speechmatics,stock_from_text,clean,9,organisation,True,False,I work for Tom Baranski at Halden Surveys in Leeds.,I work for [name] at [organization] in [location_city].
+speechmatics,stock_from_text,clean,9,city,True,False,I work for Tom Baranski at Halden Surveys in Leeds.,I work for [name] at [organization] in [location_city].
+speechmatics,stock_from_text,clean,10,passport,True,False,My passport number is 533401372 and it was issued in Cardiff.,My passport number is [passport_number] and it was issued in [location_city].
+speechmatics,stock_from_text,clean,10,city,True,False,My passport number is 533401372 and it was issued in Cardiff.,My passport number is [passport_number] and it was issued in [location_city].
+speechmatics,stock_from_text,clean,11,name,True,False,Doctor Amara Nwosu prescribed 40mg of atorvastatin for my cholesterol.,[occupation] [name_medical_professional] prescribed 40mg of atorvastatin for my cholesterol.
+speechmatics,stock_from_text,clean,11,medication,True,True,Doctor Amara Nwosu prescribed 40mg of atorvastatin for my cholesterol.,[occupation] [name_medical_professional] prescribed 40mg of atorvastatin for my cholesterol.
+speechmatics,stock_from_text,clean,11,health_condition,True,True,Doctor Amara Nwosu prescribed 40mg of atorvastatin for my cholesterol.,[occupation] [name_medical_professional] prescribed 40mg of atorvastatin for my cholesterol.
+speechmatics,stock_from_text,clean,12,name,True,False,"If I am not in, call my partner, Lucas Ferreira on 07700 900456.","If I am not in, call my partner, [name] on [phone_number]."
+speechmatics,stock_from_text,clean,12,phone,True,False,"If I am not in, call my partner, Lucas Ferreira on 07700 900456.","If I am not in, call my partner, [name] on [phone_number]."
+elevenlabs,stock_from_text,noise_10dB,1,name,True,False,"My name is Daniel Okafor, and I was born on the 3rd of March, 1984.","My name is {NAME}, and I was born on the {DOB}."
+elevenlabs,stock_from_text,noise_10dB,1,date_of_birth,True,False,"My name is Daniel Okafor, and I was born on the 3rd of March, 1984.","My name is {NAME}, and I was born on the {DOB}."
+elevenlabs,stock_from_text,noise_10dB,2,phone,True,False,You can reach me on 07700900123 after 6:00 in the evening.,You can reach me on {PHONE_NUMBER} after {TIME}.
+elevenlabs,stock_from_text,noise_10dB,3,email,True,False,Please send the invoice to priya.ramani@example.com before Friday.,Please send the invoice to {EMAIL_ADDRESS} before {DATE}.
+elevenlabs,stock_from_text,noise_10dB,4,address,True,False,"I live at 42 Wellfield Road in Bristol, and the postcode is BS8 4QX.","I live at {LOCATION_ADDRESS} in {LOCATION_CITY}, and the postcode is {LOCATION_ZIP}."
+elevenlabs,stock_from_text,noise_10dB,4,postcode,True,False,"I live at 42 Wellfield Road in Bristol, and the postcode is BS8 4QX.","I live at {LOCATION_ADDRESS} in {LOCATION_CITY}, and the postcode is {LOCATION_ZIP}."
+elevenlabs,stock_from_text,noise_10dB,5,card,True,False,"The card number is 4111 1111 1111 1111, and it expires in August 2029.","The card number is {CREDIT_CARD}, and it expires in {CREDIT_CARD_EXPIRATION}."
+elevenlabs,stock_from_text,noise_10dB,5,card_expiry,True,False,"The card number is 4111 1111 1111 1111, and it expires in August 2029.","The card number is {CREDIT_CARD}, and it expires in {CREDIT_CARD_EXPIRATION}."
+elevenlabs,stock_from_text,noise_10dB,6,name,True,False,"My sister, Hannah Lindquist, will collect the parcel for me.","My sister, {NAME}, will collect the parcel for me."
+elevenlabs,stock_from_text,noise_10dB,7,national_id,True,False,My National Insurance number is QQ123456C.,My National Insurance number is {SSN}.
+elevenlabs,stock_from_text,noise_10dB,8,bank_account,True,False,"The account number is 31926819, and the sort code is 60-16-13.","The account number is {BANK_ACCOUNT}, and the sort code is 60-16-13."
+elevenlabs,stock_from_text,noise_10dB,8,sort_code,True,True,"The account number is 31926819, and the sort code is 60-16-13.","The account number is {BANK_ACCOUNT}, and the sort code is 60-16-13."
+elevenlabs,stock_from_text,noise_10dB,9,name,True,False,I work for Tom Baranski at Halden Surveys in Leeds.,I work for {NAME} at Halden Surveys in {LOCATION_CITY}.
+elevenlabs,stock_from_text,noise_10dB,9,organisation,True,True,I work for Tom Baranski at Halden Surveys in Leeds.,I work for {NAME} at Halden Surveys in {LOCATION_CITY}.
+elevenlabs,stock_from_text,noise_10dB,9,city,True,False,I work for Tom Baranski at Halden Surveys in Leeds.,I work for {NAME} at Halden Surveys in {LOCATION_CITY}.
+elevenlabs,stock_from_text,noise_10dB,10,passport,True,False,"My passport number is 533401372, and it was issued in Cardiff.","My passport number is {PASSPORT_NUMBER}, and it was issued in {LOCATION_CITY}."
+elevenlabs,stock_from_text,noise_10dB,10,city,True,False,"My passport number is 533401372, and it was issued in Cardiff.","My passport number is {PASSPORT_NUMBER}, and it was issued in {LOCATION_CITY}."
+elevenlabs,stock_from_text,noise_10dB,11,name,True,False,Dr. Amara Nwosu prescribed 40 milligrams of atorvastatin for my cholesterol.,{NAME_MEDICAL_PROFESSIONAL} prescribed 40 milligrams of atorvastatin for my cholesterol.
+elevenlabs,stock_from_text,noise_10dB,11,medication,True,True,Dr. Amara Nwosu prescribed 40 milligrams of atorvastatin for my cholesterol.,{NAME_MEDICAL_PROFESSIONAL} prescribed 40 milligrams of atorvastatin for my cholesterol.
+elevenlabs,stock_from_text,noise_10dB,11,health_condition,True,True,Dr. Amara Nwosu prescribed 40 milligrams of atorvastatin for my cholesterol.,{NAME_MEDICAL_PROFESSIONAL} prescribed 40 milligrams of atorvastatin for my cholesterol.
+elevenlabs,stock_from_text,noise_10dB,12,name,True,False,"If I am not in, call my partner Lucas Ferreira on 07700 900 456.","If I am not in, call my partner {NAME} on {PHONE_NUMBER}."
+elevenlabs,stock_from_text,noise_10dB,12,phone,True,False,"If I am not in, call my partner Lucas Ferreira on 07700 900 456.","If I am not in, call my partner {NAME} on {PHONE_NUMBER}."
+speechmatics,stock_from_text,noise_10dB,1,name,True,False,My name is Daniel Okafor and I was born on the 3rd of March 1984.,My name is [name] and I was born on the [dob].
+speechmatics,stock_from_text,noise_10dB,1,date_of_birth,True,False,My name is Daniel Okafor and I was born on the 3rd of March 1984.,My name is [name] and I was born on the [dob].
+speechmatics,stock_from_text,noise_10dB,2,phone,True,False,You can reach me on zero seven 700 900 123 after six in the evening.,You can reach me on [phone_number] after [time].
+speechmatics,stock_from_text,noise_10dB,3,email,True,False,"Please send the invoice to Priya Ramani example.com, before Friday.","Please send the invoice to [email_address], before Friday."
+speechmatics,stock_from_text,noise_10dB,4,address,True,False,I live at 42 Wellfield Road in Bristol and the postcode is BS84QX.,I live at [location_address_street] in [location_city] and the postcode is [location_zip].
+speechmatics,stock_from_text,noise_10dB,4,postcode,True,False,I live at 42 Wellfield Road in Bristol and the postcode is BS84QX.,I live at [location_address_street] in [location_city] and the postcode is [location_zip].
+speechmatics,stock_from_text,noise_10dB,5,card,True,True,The card number is 4111111111111 and it expires in August 2029.,The card number is 4111111111111 and it expires in August 2029.
+speechmatics,stock_from_text,noise_10dB,5,card_expiry,True,True,The card number is 4111111111111 and it expires in August 2029.,The card number is 4111111111111 and it expires in August 2029.
+speechmatics,stock_from_text,noise_10dB,6,name,True,False,My sister Hannah Lindqvist will collect the parcel for me.,My sister [name] will collect the parcel for me.
+speechmatics,stock_from_text,noise_10dB,7,national_id,True,False,My national insurance number is QQ 123456 C.,My national insurance number is [ssn].
+speechmatics,stock_from_text,noise_10dB,8,bank_account,True,True,"The account number is 31926819, and the sort code is 60 1613.","The account number is 31926819, and the sort code is 60 1613."
+speechmatics,stock_from_text,noise_10dB,8,sort_code,True,True,"The account number is 31926819, and the sort code is 60 1613.","The account number is 31926819, and the sort code is 60 1613."
+speechmatics,stock_from_text,noise_10dB,9,name,True,False,I work for Tom Baranski at Halden Surveys in Leeds.,I work for [name] at [organization] in [location_city].
+speechmatics,stock_from_text,noise_10dB,9,organisation,True,False,I work for Tom Baranski at Halden Surveys in Leeds.,I work for [name] at [organization] in [location_city].
+speechmatics,stock_from_text,noise_10dB,9,city,True,False,I work for Tom Baranski at Halden Surveys in Leeds.,I work for [name] at [organization] in [location_city].
+speechmatics,stock_from_text,noise_10dB,10,passport,True,False,My passport number is 533401372 and it was issued in Cardiff.,My passport number is [passport_number] and it was issued in [location_city].
+speechmatics,stock_from_text,noise_10dB,10,city,True,False,My passport number is 533401372 and it was issued in Cardiff.,My passport number is [passport_number] and it was issued in [location_city].
+speechmatics,stock_from_text,noise_10dB,11,name,True,False,Doctor Amara Nwosu prescribed 40mg of atorvastatin for my cholesterol.,[occupation] [name_medical_professional] prescribed 40mg of atorvastatin for my cholesterol.
+speechmatics,stock_from_text,noise_10dB,11,medication,True,True,Doctor Amara Nwosu prescribed 40mg of atorvastatin for my cholesterol.,[occupation] [name_medical_professional] prescribed 40mg of atorvastatin for my cholesterol.
+speechmatics,stock_from_text,noise_10dB,11,health_condition,True,True,Doctor Amara Nwosu prescribed 40mg of atorvastatin for my cholesterol.,[occupation] [name_medical_professional] prescribed 40mg of atorvastatin for my cholesterol.
+speechmatics,stock_from_text,noise_10dB,12,name,True,False,"If I am not in, call my partner, Lucas Ferreira on 077090456.","If I am not in, call my partner, [name] on [phone_number]."
+speechmatics,stock_from_text,noise_10dB,12,phone,False,False,"If I am not in, call my partner, Lucas Ferreira on 077090456.","If I am not in, call my partner, [name] on [phone_number]."

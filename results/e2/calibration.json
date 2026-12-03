@@ -1,0 +1,25 @@
+{
+  "model": "speechbrain/spkrec-ecapa-voxceleb",
+  "date": "2026-12-03",
+  "calibration_set": "LibriSpeech test-clean",
+  "n_speakers": 40,
+  "n_utterances": 200,
+  "n_target_trials": 400,
+  "n_nontarget_trials": 19500,
+  "eer": 0.007493589743589737,
+  "eer_ci": [
+    0.0,
+    0.015105798245614024
+  ],
+  "thresholds": {
+    "eer": 0.3513280749320984,
+    "far_0.01": 0.3320942944288254,
+    "far_0.001": 0.46789311710000075
+  },
+  "frr_at_threshold": {
+    "far_0.01": 0.007499999999999951,
+    "far_0.001": 0.025000000000000022
+  },
+  "target_mean": 0.7283278107643127,
+  "nontarget_mean": 0.08522673696279526
+}

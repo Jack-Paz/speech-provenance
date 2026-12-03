@@ -1,0 +1,361 @@
+judge,condition,sentence,errors,n_words,hyp
+faster-whisper-medium,real_take1,1,0,8,the birch canoe slid on the smooth planks
+faster-whisper-medium,real_take1,2,0,8,glue the sheet to the dark blue background
+faster-whisper-medium,real_take1,3,0,9,it's easy to tell the depth of a well
+faster-whisper-medium,real_take1,4,0,9,these days a chicken leg is a rare dish
+faster-whisper-medium,real_take1,5,0,7,rice is often served in round bowls
+faster-whisper-medium,real_take1,6,0,7,the juice of lemons makes fine punch
+faster-whisper-medium,real_take1,7,0,8,the box was thrown beside the parked truck
+faster-whisper-medium,real_take1,8,0,8,the hogs were fed chopped corn and garbage
+faster-whisper-medium,real_take1,9,0,7,four hours of steady work faced us
+faster-whisper-medium,real_take1,10,0,9,a large size in stockings is hard to sell
+faster-whisper-medium,real_take1,11,0,8,the boy was there when the sun rose
+faster-whisper-medium,real_take1,12,0,8,a rod is used to catch pink salmon
+faster-whisper-medium,real_take1,13,0,10,the source of the huge river is the clear spring
+faster-whisper-medium,real_take1,14,1,7,the ball straight and follow through
+faster-whisper-medium,real_take1,15,0,8,help the woman get back to her feet
+faster-whisper-medium,real_take1,16,0,9,a pot of tea helps to pass the evening
+faster-whisper-medium,real_take1,17,1,6,smokey fires lack flame and heat
+faster-whisper-medium,real_take1,18,0,7,the soft cushion broke the man's fall
+faster-whisper-medium,real_take1,19,0,8,the salt breeze came across from the sea
+faster-whisper-medium,real_take1,20,1,8,the girl at the booth sold bonds
+faster-whisper-medium,real_take2,1,0,8,the birch canoe slid on the smooth planks
+faster-whisper-medium,real_take2,2,0,8,glue the sheet to the dark blue background
+faster-whisper-medium,real_take2,3,0,9,it's easy to tell the depth of a well
+faster-whisper-medium,real_take2,4,0,9,these days a chicken leg is a rare dish
+faster-whisper-medium,real_take2,5,0,7,rice is often served in round bowls
+faster-whisper-medium,real_take2,6,0,7,the juice of lemons makes fine punch
+faster-whisper-medium,real_take2,7,0,8,the box was thrown beside the parked truck
+faster-whisper-medium,real_take2,8,0,8,the hogs were fed chopped corn and garbage
+faster-whisper-medium,real_take2,9,0,7,four hours of steady work faced us
+faster-whisper-medium,real_take2,10,0,9,a large size in stockings is hard to sell
+faster-whisper-medium,real_take2,11,0,8,the boy was there when the sun rose
+faster-whisper-medium,real_take2,12,0,8,a rod is used to catch pink salmon
+faster-whisper-medium,real_take2,13,0,10,the source of the huge river is the clear spring
+faster-whisper-medium,real_take2,14,0,7,kick the ball straight and follow through
+faster-whisper-medium,real_take2,15,0,8,help the woman get back to her feet
+faster-whisper-medium,real_take2,16,0,9,a pot of tea helps to pass the evening
+faster-whisper-medium,real_take2,17,1,6,smokey fires lack flame and heat
+faster-whisper-medium,real_take2,18,1,7,soft cushion broke the man's fall
+faster-whisper-medium,real_take2,19,0,8,the salt breeze came across from the sea
+faster-whisper-medium,real_take2,20,1,8,the girl at the booth sold bonds
+faster-whisper-medium,clone_from_text,1,0,8,the birch canoe slid on the smooth planks
+faster-whisper-medium,clone_from_text,2,0,8,glue the sheet to the dark blue background
+faster-whisper-medium,clone_from_text,3,0,9,it's easy to tell the depth of a well
+faster-whisper-medium,clone_from_text,4,0,9,these days a chicken leg is a rare dish
+faster-whisper-medium,clone_from_text,5,0,7,rice is often served in round bowls
+faster-whisper-medium,clone_from_text,6,0,7,the juice of lemons makes fine punch
+faster-whisper-medium,clone_from_text,7,0,8,the box was thrown beside the parked truck
+faster-whisper-medium,clone_from_text,8,0,8,the hogs were fed chopped corn and garbage
+faster-whisper-medium,clone_from_text,9,0,7,four hours of steady work faced us
+faster-whisper-medium,clone_from_text,10,0,9,a large size in stockings is hard to sell
+faster-whisper-medium,clone_from_text,11,0,8,the boy was there when the sun rose
+faster-whisper-medium,clone_from_text,12,0,8,a rod is used to catch pink salmon
+faster-whisper-medium,clone_from_text,13,0,10,the source of the huge river is the clear spring
+faster-whisper-medium,clone_from_text,14,0,7,kick the ball straight and follow through
+faster-whisper-medium,clone_from_text,15,0,8,help the woman get back to her feet
+faster-whisper-medium,clone_from_text,16,0,9,a pot of tea helps to pass the evening
+faster-whisper-medium,clone_from_text,17,1,6,smokey fires lack flame and heat
+faster-whisper-medium,clone_from_text,18,0,7,the soft cushion broke the man's fall
+faster-whisper-medium,clone_from_text,19,0,8,the salt breeze came across from the sea
+faster-whisper-medium,clone_from_text,20,1,8,the girl at the booth sold bonds
+faster-whisper-medium,stock_from_text,1,0,8,the birch canoe slid on the smooth planks
+faster-whisper-medium,stock_from_text,2,0,8,glue the sheet to the dark blue background
+faster-whisper-medium,stock_from_text,3,0,9,it's easy to tell the depth of a well
+faster-whisper-medium,stock_from_text,4,0,9,these days a chicken leg is a rare dish
+faster-whisper-medium,stock_from_text,5,0,7,rice is often served in round bowls
+faster-whisper-medium,stock_from_text,6,0,7,the juice of lemons makes fine punch
+faster-whisper-medium,stock_from_text,7,0,8,the box was thrown beside the parked truck
+faster-whisper-medium,stock_from_text,8,0,8,the hogs were fed chopped corn and garbage
+faster-whisper-medium,stock_from_text,9,0,7,four hours of steady work faced us
+faster-whisper-medium,stock_from_text,10,0,9,a large size in stockings is hard to sell
+faster-whisper-medium,stock_from_text,11,0,8,the boy was there when the sun rose
+faster-whisper-medium,stock_from_text,12,0,8,a rod is used to catch pink salmon
+faster-whisper-medium,stock_from_text,13,0,10,the source of the huge river is the clear spring
+faster-whisper-medium,stock_from_text,14,0,7,kick the ball straight and follow through
+faster-whisper-medium,stock_from_text,15,0,8,help the woman get back to her feet
+faster-whisper-medium,stock_from_text,16,0,9,a pot of tea helps to pass the evening
+faster-whisper-medium,stock_from_text,17,0,6,smoky fires lack flame and heat
+faster-whisper-medium,stock_from_text,18,0,7,the soft cushion broke the man's fall
+faster-whisper-medium,stock_from_text,19,0,8,the salt breeze came across from the sea
+faster-whisper-medium,stock_from_text,20,1,8,the girl at the booth sold bonds
+faster-whisper-medium,take1_converted_to_clone,1,0,8,the birch canoe slid on the smooth planks
+faster-whisper-medium,take1_converted_to_clone,2,0,8,glue the sheet to the dark blue background
+faster-whisper-medium,take1_converted_to_clone,3,0,9,it's easy to tell the depth of a well
+faster-whisper-medium,take1_converted_to_clone,4,0,9,these days a chicken leg is a rare dish
+faster-whisper-medium,take1_converted_to_clone,5,0,7,rice is often served in round bowls
+faster-whisper-medium,take1_converted_to_clone,6,0,7,the juice of lemons makes fine punch
+faster-whisper-medium,take1_converted_to_clone,7,0,8,the box was thrown beside the parked truck
+faster-whisper-medium,take1_converted_to_clone,8,0,8,the hogs were fed chopped corn and garbage
+faster-whisper-medium,take1_converted_to_clone,9,0,7,four hours of steady work faced us
+faster-whisper-medium,take1_converted_to_clone,10,0,9,a large size in stockings is hard to sell
+faster-whisper-medium,take1_converted_to_clone,11,0,8,the boy was there when the sun rose
+faster-whisper-medium,take1_converted_to_clone,12,0,8,a rod is used to catch pink salmon
+faster-whisper-medium,take1_converted_to_clone,13,0,10,the source of the huge river is the clear spring
+faster-whisper-medium,take1_converted_to_clone,14,1,7,the ball straight and follow through
+faster-whisper-medium,take1_converted_to_clone,15,0,8,help the woman get back to her feet
+faster-whisper-medium,take1_converted_to_clone,16,0,9,a pot of tea helps to pass the evening
+faster-whisper-medium,take1_converted_to_clone,17,1,6,smokey fires lack flame and heat
+faster-whisper-medium,take1_converted_to_clone,18,0,7,the soft cushion broke the man's fall
+faster-whisper-medium,take1_converted_to_clone,19,0,8,the salt breeze came across from the sea
+faster-whisper-medium,take1_converted_to_clone,20,1,8,the girl at the booth sold bonds
+faster-whisper-medium,take1_converted_to_stock,1,0,8,the birch canoe slid on the smooth planks
+faster-whisper-medium,take1_converted_to_stock,2,0,8,glue the sheet to the dark blue background
+faster-whisper-medium,take1_converted_to_stock,3,0,9,it's easy to tell the depth of a well
+faster-whisper-medium,take1_converted_to_stock,4,0,9,these days a chicken leg is a rare dish
+faster-whisper-medium,take1_converted_to_stock,5,1,7,christ is often served in round bowls
+faster-whisper-medium,take1_converted_to_stock,6,0,7,the juice of lemons makes fine punch
+faster-whisper-medium,take1_converted_to_stock,7,0,8,the box was thrown beside the parked truck
+faster-whisper-medium,take1_converted_to_stock,8,0,8,the hogs were fed chopped corn and garbage
+faster-whisper-medium,take1_converted_to_stock,9,0,7,four hours of steady work faced us
+faster-whisper-medium,take1_converted_to_stock,10,0,9,a large size in stockings is hard to sell
+faster-whisper-medium,take1_converted_to_stock,11,0,8,the boy was there when the sun rose
+faster-whisper-medium,take1_converted_to_stock,12,0,8,a rod is used to catch pink salmon
+faster-whisper-medium,take1_converted_to_stock,13,0,10,the source of the huge river is the clear spring
+faster-whisper-medium,take1_converted_to_stock,14,0,7,kick the ball straight and follow through
+faster-whisper-medium,take1_converted_to_stock,15,0,8,help the woman get back to her feet
+faster-whisper-medium,take1_converted_to_stock,16,0,9,a pot of tea helps to pass the evening
+faster-whisper-medium,take1_converted_to_stock,17,1,6,smokey fires lack flame and heat
+faster-whisper-medium,take1_converted_to_stock,18,0,7,the soft cushion broke the man's fall
+faster-whisper-medium,take1_converted_to_stock,19,0,8,the salt breeze came across from the sea
+faster-whisper-medium,take1_converted_to_stock,20,1,8,the girl at the booth sold bonds
+elevenlabs,real_take1,1,0,8,The birch canoe slid on the smooth planks.
+elevenlabs,real_take1,2,0,8,Glue the sheet to the dark blue background.
+elevenlabs,real_take1,3,0,9,It's easy to tell the depth of a well.
+elevenlabs,real_take1,4,0,9,"These days, a chicken leg is a rare dish."
+elevenlabs,real_take1,5,0,7,Rice is often served in round bowls.
+elevenlabs,real_take1,6,0,7,The juice of lemons makes fine punch.
+elevenlabs,real_take1,7,0,8,The box was thrown beside the parked truck.
+elevenlabs,real_take1,8,0,8,The hogs were fed chopped corn and garbage.
+elevenlabs,real_take1,9,0,7,Four hours of steady work faced us.
+elevenlabs,real_take1,10,0,9,A large size in stockings is hard to sell.
+elevenlabs,real_take1,11,0,8,The boy was there when the sun rose.
+elevenlabs,real_take1,12,0,8,A rod is used to catch pink salmon.
+elevenlabs,real_take1,13,0,10,The source of the huge river is the clear spring.
+elevenlabs,real_take1,14,1,7,Hit the ball straight and follow through.
+elevenlabs,real_take1,15,0,8,Help the woman get back to her feet.
+elevenlabs,real_take1,16,0,9,A pot of tea helps to pass the evening.
+elevenlabs,real_take1,17,0,6,Smoky fires lack flame and heat.
+elevenlabs,real_take1,18,0,7,The soft cushion broke the man's fall.
+elevenlabs,real_take1,19,0,8,The salt breeze came across from the sea.
+elevenlabs,real_take1,20,1,8,The girl at the booth sold 50 bonds.
+elevenlabs,real_take2,1,0,8,The birch canoe slid on the smooth planks.
+elevenlabs,real_take2,2,0,8,Glue the sheet to the dark blue background.
+elevenlabs,real_take2,3,0,9,It's easy to tell the depth of a well.
+elevenlabs,real_take2,4,0,9,"These days, a chicken leg is a rare dish."
+elevenlabs,real_take2,5,0,7,Rice is often served in round bowls.
+elevenlabs,real_take2,6,0,7,The juice of lemons makes fine punch.
+elevenlabs,real_take2,7,0,8,The box was thrown beside the parked truck.
+elevenlabs,real_take2,8,0,8,The hogs were fed chopped corn and garbage.
+elevenlabs,real_take2,9,0,7,Four hours of steady work faced us.
+elevenlabs,real_take2,10,0,9,A large size in stockings is hard to sell.
+elevenlabs,real_take2,11,0,8,The boy was there when the sun rose.
+elevenlabs,real_take2,12,0,8,A rod is used to catch pink salmon.
+elevenlabs,real_take2,13,0,10,The source of the huge river is the clear spring.
+elevenlabs,real_take2,14,0,7,Kick the ball straight and follow through.
+elevenlabs,real_take2,15,0,8,Help the woman get back to her feet.
+elevenlabs,real_take2,16,0,9,A pot of tea helps to pass the evening.
+elevenlabs,real_take2,17,0,6,smoky fires lack flame and heat.
+elevenlabs,real_take2,18,0,7,The soft cushion broke the man's fall.
+elevenlabs,real_take2,19,0,8,The salt breeze came across from the sea.
+elevenlabs,real_take2,20,1,8,The girl at the booth sold 50 bonds.
+elevenlabs,clone_from_text,1,0,8,The birch canoe slid on the smooth planks.
+elevenlabs,clone_from_text,2,0,8,glue the sheet to the dark blue background.
+elevenlabs,clone_from_text,3,0,9,It's easy to tell the depth of a well.
+elevenlabs,clone_from_text,4,0,9,"These days, a chicken leg is a rare dish."
+elevenlabs,clone_from_text,5,0,7,Rice is often served in round bowls.
+elevenlabs,clone_from_text,6,0,7,The juice of lemons makes fine punch.
+elevenlabs,clone_from_text,7,0,8,The box was thrown beside the parked truck.
+elevenlabs,clone_from_text,8,0,8,The hogs were fed chopped corn and garbage.
+elevenlabs,clone_from_text,9,0,7,Four hours of steady work faced us.
+elevenlabs,clone_from_text,10,0,9,A large size in stockings is hard to sell.
+elevenlabs,clone_from_text,11,0,8,The boy was there when the sun rose.
+elevenlabs,clone_from_text,12,0,8,A rod is used to catch pink salmon.
+elevenlabs,clone_from_text,13,0,10,The source of the huge river is the clear spring.
+elevenlabs,clone_from_text,14,0,7,Kick the ball straight and follow through.
+elevenlabs,clone_from_text,15,0,8,Help the woman get back to her feet.
+elevenlabs,clone_from_text,16,0,9,A pot of tea helps to pass the evening.
+elevenlabs,clone_from_text,17,0,6,Smoky fires lack flame and heat.
+elevenlabs,clone_from_text,18,0,7,The soft cushion broke the man's fall.
+elevenlabs,clone_from_text,19,0,8,The salt breeze came across from the sea.
+elevenlabs,clone_from_text,20,1,8,The girl at the booth sold 50 bonds.
+elevenlabs,stock_from_text,1,0,8,The birch canoe slid on the smooth planks.
+elevenlabs,stock_from_text,2,0,8,Glue the sheet to the dark blue background.
+elevenlabs,stock_from_text,3,0,9,It's easy to tell the depth of a well.
+elevenlabs,stock_from_text,4,0,9,"These days, a chicken leg is a rare dish."
+elevenlabs,stock_from_text,5,0,7,Rice is often served in round bowls.
+elevenlabs,stock_from_text,6,0,7,The juice of lemons makes fine punch.
+elevenlabs,stock_from_text,7,0,8,The box was thrown beside the parked truck.
+elevenlabs,stock_from_text,8,0,8,The hogs were fed chopped corn and garbage.
+elevenlabs,stock_from_text,9,0,7,Four hours of steady work faced us.
+elevenlabs,stock_from_text,10,0,9,A large size in stockings is hard to sell.
+elevenlabs,stock_from_text,11,0,8,The boy was there when the sun rose.
+elevenlabs,stock_from_text,12,0,8,A rod is used to catch pink salmon.
+elevenlabs,stock_from_text,13,0,10,The source of the huge river is the clear spring.
+elevenlabs,stock_from_text,14,0,7,Kick the ball straight and follow through.
+elevenlabs,stock_from_text,15,0,8,Help the woman get back to her feet.
+elevenlabs,stock_from_text,16,0,9,A pot of tea helps to pass the evening.
+elevenlabs,stock_from_text,17,0,6,Smoky fires lack flame and heat.
+elevenlabs,stock_from_text,18,0,7,The soft cushion broke the man's fall.
+elevenlabs,stock_from_text,19,0,8,The salt breeze came across from the sea.
+elevenlabs,stock_from_text,20,1,8,The girl at the booth sold 50 bonds.
+elevenlabs,take1_converted_to_clone,1,0,8,The birch canoe slid on the smooth planks.
+elevenlabs,take1_converted_to_clone,2,0,8,Glue the sheet to the dark blue background.
+elevenlabs,take1_converted_to_clone,3,0,9,It's easy to tell the depth of a well.
+elevenlabs,take1_converted_to_clone,4,0,9,"These days, a chicken leg is a rare dish."
+elevenlabs,take1_converted_to_clone,5,0,7,Rice is often served in round bowls.
+elevenlabs,take1_converted_to_clone,6,0,7,The juice of lemons makes fine punch.
+elevenlabs,take1_converted_to_clone,7,0,8,The box was thrown beside the parked truck.
+elevenlabs,take1_converted_to_clone,8,0,8,The hogs were fed chopped corn and garbage.
+elevenlabs,take1_converted_to_clone,9,0,7,Four hours of steady work faced us.
+elevenlabs,take1_converted_to_clone,10,0,9,A large size in stockings is hard to sell.
+elevenlabs,take1_converted_to_clone,11,0,8,The boy was there when the sun rose.
+elevenlabs,take1_converted_to_clone,12,0,8,A rod is used to catch pink salmon.
+elevenlabs,take1_converted_to_clone,13,0,10,The source of the huge river is the clear spring.
+elevenlabs,take1_converted_to_clone,14,1,7,Hit the ball straight and follow through.
+elevenlabs,take1_converted_to_clone,15,0,8,Help the woman get back to her feet.
+elevenlabs,take1_converted_to_clone,16,0,9,A pot of tea helps to pass the evening.
+elevenlabs,take1_converted_to_clone,17,0,6,Smoky fires lack flame and heat.
+elevenlabs,take1_converted_to_clone,18,0,7,The soft cushion broke the man's fall.
+elevenlabs,take1_converted_to_clone,19,0,8,The salt breeze came across from the sea.
+elevenlabs,take1_converted_to_clone,20,1,8,The girl at the booth sold 50 bonds.
+elevenlabs,take1_converted_to_stock,1,0,8,The birch canoe slid on the smooth planks.
+elevenlabs,take1_converted_to_stock,2,0,8,Glue the sheet to the dark blue background.
+elevenlabs,take1_converted_to_stock,3,0,9,It's easy to tell the depth of a well.
+elevenlabs,take1_converted_to_stock,4,0,9,"These days, a chicken leg is a rare dish."
+elevenlabs,take1_converted_to_stock,5,1,7,Kreis is often served in round bowls.
+elevenlabs,take1_converted_to_stock,6,0,7,The juice of lemons makes fine punch.
+elevenlabs,take1_converted_to_stock,7,0,8,The box was thrown beside the parked truck.
+elevenlabs,take1_converted_to_stock,8,0,8,The hogs were fed chopped corn and garbage.
+elevenlabs,take1_converted_to_stock,9,0,7,Four hours of steady work faced us.
+elevenlabs,take1_converted_to_stock,10,0,9,A large size in stockings is hard to sell.
+elevenlabs,take1_converted_to_stock,11,0,8,The boy was there when the sun rose.
+elevenlabs,take1_converted_to_stock,12,0,8,A rod is used to catch pink salmon.
+elevenlabs,take1_converted_to_stock,13,0,10,The source of the huge river is the clear spring.
+elevenlabs,take1_converted_to_stock,14,1,7,Hit the ball straight and follow through.
+elevenlabs,take1_converted_to_stock,15,0,8,Help the woman get back to her feet.
+elevenlabs,take1_converted_to_stock,16,0,9,A pot of tea helps to pass the evening.
+elevenlabs,take1_converted_to_stock,17,0,6,Smoky fires lack flame and heat.
+elevenlabs,take1_converted_to_stock,18,0,7,The soft cushion broke the man's fall.
+elevenlabs,take1_converted_to_stock,19,0,8,The salt breeze came across from the sea.
+elevenlabs,take1_converted_to_stock,20,1,8,The girl at the booth sold 50 bonds.
+speechmatics,real_take1,1,0,8,The birch canoe slid on the smooth planks.
+speechmatics,real_take1,2,0,8,Glue the sheet to the dark blue background.
+speechmatics,real_take1,3,0,9,It's easy to tell the depth of a well.
+speechmatics,real_take1,4,0,9,"These days, a chicken leg is a rare dish."
+speechmatics,real_take1,5,0,7,Rice is often served in round bowls.
+speechmatics,real_take1,6,0,7,The juice of lemons makes fine punch.
+speechmatics,real_take1,7,0,8,The box was thrown beside the parked truck.
+speechmatics,real_take1,8,0,8,The hogs were fed chopped corn and garbage.
+speechmatics,real_take1,9,0,7,Four hours of steady work faced us.
+speechmatics,real_take1,10,0,9,A large size in stockings is hard to sell.
+speechmatics,real_take1,11,0,8,The boy was there when the sun rose.
+speechmatics,real_take1,12,0,8,A rod is used to catch pink salmon.
+speechmatics,real_take1,13,0,10,The source of the huge river is the clear spring.
+speechmatics,real_take1,14,1,7,The ball straight and follow through.
+speechmatics,real_take1,15,0,8,Help the woman get back to her feet.
+speechmatics,real_take1,16,0,9,A pot of tea helps to pass the evening.
+speechmatics,real_take1,17,0,6,Smoky fires lack flame and heat.
+speechmatics,real_take1,18,0,7,The soft cushion broke the man's fall.
+speechmatics,real_take1,19,0,8,The salt breeze came across from the sea.
+speechmatics,real_take1,20,1,8,The girl at the booth sold 50 bonds.
+speechmatics,real_take2,1,0,8,The birch canoe slid on the smooth planks.
+speechmatics,real_take2,2,0,8,Glue the sheet to the dark blue background.
+speechmatics,real_take2,3,0,9,It's easy to tell the depth of a well.
+speechmatics,real_take2,4,0,9,"These days, a chicken leg is a rare dish."
+speechmatics,real_take2,5,0,7,Rice is often served in round bowls.
+speechmatics,real_take2,6,0,7,The juice of lemons makes fine punch.
+speechmatics,real_take2,7,0,8,The box was thrown beside the parked truck.
+speechmatics,real_take2,8,0,8,The hogs were fed chopped corn and garbage.
+speechmatics,real_take2,9,0,7,Four hours of steady work faced us.
+speechmatics,real_take2,10,0,9,A large size in stockings is hard to sell.
+speechmatics,real_take2,11,0,8,The boy was there when the sun rose.
+speechmatics,real_take2,12,0,8,A rod is used to catch pink salmon.
+speechmatics,real_take2,13,0,10,The source of the huge river is the clear spring.
+speechmatics,real_take2,14,0,7,Kick the ball straight and follow through.
+speechmatics,real_take2,15,0,8,Help the woman get back to her feet.
+speechmatics,real_take2,16,0,9,A pot of tea helps to pass the evening.
+speechmatics,real_take2,17,0,6,Smoky fires lack flame and heat.
+speechmatics,real_take2,18,1,7,A soft cushion broke the man's fall.
+speechmatics,real_take2,19,0,8,The salt breeze came across from the sea.
+speechmatics,real_take2,20,1,8,The girl at the booth sold 50 bonds.
+speechmatics,clone_from_text,1,0,8,The birch canoe slid on the smooth planks.
+speechmatics,clone_from_text,2,0,8,Glue the sheet to the dark blue background.
+speechmatics,clone_from_text,3,0,9,It's easy to tell the depth of a well.
+speechmatics,clone_from_text,4,0,9,"These days, a chicken leg is a rare dish."
+speechmatics,clone_from_text,5,0,7,Rice is often served in round bowls.
+speechmatics,clone_from_text,6,0,7,The juice of lemons makes fine punch.
+speechmatics,clone_from_text,7,0,8,The box was thrown beside the parked truck.
+speechmatics,clone_from_text,8,0,8,The hogs were fed chopped corn and garbage.
+speechmatics,clone_from_text,9,0,7,Four hours of steady work faced us.
+speechmatics,clone_from_text,10,0,9,A large size in stockings is hard to sell.
+speechmatics,clone_from_text,11,0,8,The boy was there when the sun rose.
+speechmatics,clone_from_text,12,0,8,A rod is used to catch pink salmon.
+speechmatics,clone_from_text,13,0,10,The source of the huge river is the clear spring.
+speechmatics,clone_from_text,14,0,7,Kick the ball straight and follow through.
+speechmatics,clone_from_text,15,0,8,Help the woman get back to her feet.
+speechmatics,clone_from_text,16,0,9,A pot of tea helps to pass the evening.
+speechmatics,clone_from_text,17,0,6,Smoky fires lack flame and heat.
+speechmatics,clone_from_text,18,0,7,The soft cushion broke the man's fall.
+speechmatics,clone_from_text,19,0,8,The salt breeze came across from the sea.
+speechmatics,clone_from_text,20,1,8,The girl at the booth sold 50 bonds.
+speechmatics,stock_from_text,1,0,8,The birch canoe slid on the smooth planks.
+speechmatics,stock_from_text,2,0,8,Glue the sheet to the dark blue background.
+speechmatics,stock_from_text,3,0,9,It's easy to tell the depth of a well.
+speechmatics,stock_from_text,4,0,9,"These days, a chicken leg is a rare dish."
+speechmatics,stock_from_text,5,0,7,Rice is often served in round bowls.
+speechmatics,stock_from_text,6,0,7,The juice of lemons makes fine punch.
+speechmatics,stock_from_text,7,0,8,The box was thrown beside the parked truck.
+speechmatics,stock_from_text,8,0,8,The hogs were fed chopped corn and garbage.
+speechmatics,stock_from_text,9,0,7,Four hours of steady work faced us.
+speechmatics,stock_from_text,10,0,9,A large size in stockings is hard to sell.
+speechmatics,stock_from_text,11,0,8,The boy was there when the sun rose.
+speechmatics,stock_from_text,12,0,8,A rod is used to catch pink salmon.
+speechmatics,stock_from_text,13,0,10,The source of the huge river is the clear spring.
+speechmatics,stock_from_text,14,0,7,Kick the ball straight and follow through.
+speechmatics,stock_from_text,15,0,8,Help the woman get back to her feet.
+speechmatics,stock_from_text,16,0,9,A pot of tea helps to pass the evening.
+speechmatics,stock_from_text,17,0,6,Smoky fires lack flame and heat.
+speechmatics,stock_from_text,18,0,7,The soft cushion broke the man's fall.
+speechmatics,stock_from_text,19,0,8,The salt breeze came across from the sea.
+speechmatics,stock_from_text,20,1,8,The girl at the booth sold 50 bonds.
+speechmatics,take1_converted_to_clone,1,0,8,The birch canoe slid on the smooth planks.
+speechmatics,take1_converted_to_clone,2,0,8,Glue the sheet to the dark blue background.
+speechmatics,take1_converted_to_clone,3,0,9,It's easy to tell the depth of a well.
+speechmatics,take1_converted_to_clone,4,0,9,"These days, a chicken leg is a rare dish."
+speechmatics,take1_converted_to_clone,5,1,7,Price is often served in round bowls.
+speechmatics,take1_converted_to_clone,6,0,7,The juice of lemons makes fine punch.
+speechmatics,take1_converted_to_clone,7,0,8,The box was thrown beside the parked truck.
+speechmatics,take1_converted_to_clone,8,0,8,The hogs were fed chopped corn and garbage.
+speechmatics,take1_converted_to_clone,9,0,7,Four hours of steady work faced us.
+speechmatics,take1_converted_to_clone,10,0,9,A large size in stockings is hard to sell.
+speechmatics,take1_converted_to_clone,11,0,8,The boy was there when the sun rose.
+speechmatics,take1_converted_to_clone,12,0,8,A rod is used to catch pink salmon.
+speechmatics,take1_converted_to_clone,13,0,10,The source of the huge river is the clear spring.
+speechmatics,take1_converted_to_clone,14,0,7,Kick the ball straight and follow through.
+speechmatics,take1_converted_to_clone,15,0,8,Help the woman get back to her feet.
+speechmatics,take1_converted_to_clone,16,0,9,A pot of tea helps to pass the evening.
+speechmatics,take1_converted_to_clone,17,0,6,Smoky fires lack flame and heat.
+speechmatics,take1_converted_to_clone,18,0,7,The soft cushion broke the man's fall.
+speechmatics,take1_converted_to_clone,19,0,8,The salt breeze came across from the sea.
+speechmatics,take1_converted_to_clone,20,1,8,The girl at the booth sold 50 bonds.
+speechmatics,take1_converted_to_stock,1,0,8,The birch canoe slid on the smooth planks.
+speechmatics,take1_converted_to_stock,2,0,8,Glue the sheet to the dark blue background.
+speechmatics,take1_converted_to_stock,3,0,9,It's easy to tell the depth of a well.
+speechmatics,take1_converted_to_stock,4,0,9,"These days, a chicken leg is a rare dish."
+speechmatics,take1_converted_to_stock,5,1,7,Christ is often served in round bowls.
+speechmatics,take1_converted_to_stock,6,0,7,The juice of lemons makes fine punch.
+speechmatics,take1_converted_to_stock,7,0,8,The box was thrown beside the parked truck.
+speechmatics,take1_converted_to_stock,8,0,8,The hogs were fed chopped corn and garbage.
+speechmatics,take1_converted_to_stock,9,0,7,Four hours of steady work faced us.
+speechmatics,take1_converted_to_stock,10,0,9,A large size in stockings is hard to sell.
+speechmatics,take1_converted_to_stock,11,0,8,The boy was there when the sun rose.
+speechmatics,take1_converted_to_stock,12,0,8,A rod is used to catch pink salmon.
+speechmatics,take1_converted_to_stock,13,0,10,The source of the huge river is the clear spring.
+speechmatics,take1_converted_to_stock,14,1,7,The ball straight and follow through.
+speechmatics,take1_converted_to_stock,15,0,8,Help the woman get back to her feet.
+speechmatics,take1_converted_to_stock,16,0,9,A pot of tea helps to pass the evening.
+speechmatics,take1_converted_to_stock,17,0,6,Smoky fires lack flame and heat.
+speechmatics,take1_converted_to_stock,18,0,7,The soft cushion broke the man's fall.
+speechmatics,take1_converted_to_stock,19,0,8,The salt breeze came across from the sea.
+speechmatics,take1_converted_to_stock,20,1,8,The girl at the booth sold 50 bonds.

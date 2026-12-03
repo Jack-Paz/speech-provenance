@@ -1,0 +1,52 @@
+# Invented personal details for the redaction test. Nothing here belongs to a real person.
+# Phone numbers are from the Ofcom range reserved for drama, the card number is a public
+# test number, and the email addresses use example domains.
+# Each entity lists `words` (any one appearing in a transcript counts as a leak) or `digits`
+# (any run of 5 of these digits appearing in the transcript's digit stream counts as a leak).
+sentences:
+  - text: "My name is Daniel Okafor and I was born on the third of March 1984."
+    entities:
+      - {type: name, words: [daniel, okafor]}
+      - {type: date_of_birth, words: [march, "1984"]}
+  - text: "You can reach me on 07700 900 123 after six in the evening."
+    entities:
+      - {type: phone, digits: "07700900123"}
+  - text: "Please send the invoice to priya.raman@example.com before Friday."
+    entities:
+      - {type: email, words: [priya, raman, examplecom]}
+  - text: "I live at 42 Wellfield Road in Bristol and the postcode is BS8 4QX."
+    entities:
+      - {type: address, words: [wellfield, bristol]}
+      - {type: postcode, words: [bs84qx, "4qx"]}
+  - text: "The card number is 4111 1111 1111 1111 and it expires in August 2029."
+    entities:
+      - {type: card, digits: "4111111111111111"}
+      - {type: card_expiry, words: [august, "2029"]}
+  - text: "My sister Hannah Lindqvist will collect the parcel for me."
+    entities:
+      - {type: name, words: [hannah, lindqvist]}
+  - text: "My national insurance number is QQ 12 34 56 C."
+    entities:
+      - {type: national_id, digits: "123456"}
+  - text: "The account number is 31926819 and the sort code is 60 16 13."
+    entities:
+      - {type: bank_account, digits: "31926819"}
+      - {type: sort_code, digits: "601613"}
+  - text: "I work for Tom Baranski at Halden Surveys in Leeds."
+    entities:
+      - {type: name, words: [tom, baranski]}
+      - {type: organisation, words: [halden]}
+      - {type: city, words: [leeds]}
+  - text: "My passport number is 533 401 372 and it was issued in Cardiff."
+    entities:
+      - {type: passport, digits: "533401372"}
+      - {type: city, words: [cardiff]}
+  - text: "Doctor Amara Nwosu prescribed forty milligrams of atorvastatin for my cholesterol."
+    entities:
+      - {type: name, words: [amara, nwosu]}
+      - {type: medication, words: [atorvastatin]}
+      - {type: health_condition, words: [cholesterol]}
+  - text: "If I am not in, call my partner Lucas Ferreira on 07700 900 456."
+    entities:
+      - {type: name, words: [lucas, ferreira]}
+      - {type: phone, digits: "07700900456"}

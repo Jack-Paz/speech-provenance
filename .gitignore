@@ -1,0 +1,19 @@
+.env
+data/raw/
+data/cache/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+pretrained_models/
+*.pyc
+PLAN.md
+data/generated/
+data/processed/
+private/
+data/generated_extra/
+._*
+# Personal revision notes
+docs/PRIMER.md
+docs/primer.html
+# Held until the providers named in them confirm they may be named (docs/providers.md)
+results/e2/diarisation.*

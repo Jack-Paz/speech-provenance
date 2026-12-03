@@ -1,0 +1,12 @@
+# ElevenLabs speech-to-speech targets for E1 (model and settings in providers.yaml).
+# Billed per minute of input, and each utterance is converted watermarked and clean.
+# 2026-12-02: about 8.5 minutes in total for the settings below.
+targets:
+  stock_george:            # premade voice "George", male, British
+    voice_id: JBFqnCBsd6RMkjVDRZzb
+    sources: [jack, librispeech]
+    max_per_source: 20
+  jack_clone:              # instant clone of Jack built from data/processed/jack/clone_ref
+    voice_id: aH3iuk8jJ1vVYOkj6c4X
+    sources: [jack]
+    max_per_source: 20

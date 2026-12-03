@@ -1,0 +1,24 @@
+This recording is the reference sample for a clone of my own voice.
+I am reading it in a quiet room, at my normal pace, a hand's width from the microphone.
+The benchmark asks what happens to a voice when it passes through commercial speech systems.
+Three things are measured at every step: who is speaking, how they sound, and where the audio came from.
+A watermark is a signal hidden in the waveform that a detector can find later.
+Voice conversion keeps the words and the rhythm and replaces the speaker.
+If the system rebuilds the audio from the words alone, the watermark should disappear.
+Speaker verification compares two recordings and decides whether the same person made them.
+I want to know whether a typical threshold would accept my clone as me.
+Diarisation splits a conversation into turns and gives each speaker a label.
+A fair test uses the same inputs for every provider and reports how many there were.
+Small experiments are useful when the uncertainty is stated next to every number.
+On Tuesday we walked eleven miles along the canal, past the old brewery and the yellow bridge.
+The forecast promised sunshine, but by four o'clock a thick grey fog had rolled in from the coast.
+She asked whether the museum was open, and the guard shrugged and pointed at the queue.
+Could you pass me the blue folder, the one with the cracked spine and the coffee stain?
+Seven quick jugglers practised behind the garage while the neighbours watched from the fence.
+Nobody expected the judge to laugh, and for a moment the whole room forgot why it was there.
+Fresh bread, sharp cheese and a jar of plum chutney were all we had left by Thursday.
+The engineer measured the gap twice, wrote the number down, and still looked unconvinced.
+When the power failed, the children cheered and went looking for candles in the kitchen drawer.
+He whispered the answer, which was wrong, with the confidence of a man who had checked.
+A violin, a zither and an oboe make an unusual trio, though the audience enjoyed it.
+Thank you for listening, this is the end of the reference sample.
