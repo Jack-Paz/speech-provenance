@@ -1,6 +1,18 @@
 # Speech provenance study
 
-Suppose a speaker publishes recordings of themself and wants listeners to be able to check where a recording came from. This is provenance: who made the recording and what processing has been applied to it. Provenance is becoming harder to establish as high-quality voice cloning and voice conversion systems become widely available. Processing also occurs when media is uploaded to platforms such as social media websites, which might alter the content and destroy provenance information, without malicious intent. Some actors do have malicious intent though, and so two attackers are considered in this study: one who tries to strip provenance from a genuine recording, and one who tries to attach provenance to a forged recording.
+Suppose a speaker publishes recordings of themself and wants listeners to be able to check where a recording came from. This is provenance: who made the recording and what processing has been applied to it. This study explains how metadata, fingerprinting and watermarking can be used for audio provenance, and what happens to these technologies under platform processing (compression, noise, speed change, and redaction) and adversarial attacks (voice cloning, voice conversion, watermark spoofing).
+
+## Summary
+
+The main takeaways are:
+ - AudioSeal watermarks survive most platform processing, even redaction, but fail for speed changes. 
+ - The spectral fingerprint survives redaction; the prosodic fingerprint survives speed and tempo changes. So the two are complementary, and both survive encoding.
+ - A removal attack can successfully strip the watermark via voice conversion, preserving word error rate. The spectral fingerprint is destroyed, but the prosodic fingerprint can be preserved by up to 88% rank-1 identification. 
+ - Voice conversion to the cloned voice achieves high speaker score, so the removal attacker has effectively stripped the watermark and preserved identity and content.
+ - The forgery attack succeeds at every step: cloning a voice from watermarked speech destroys the watermark; they can copy the watermark to newly generated content; and achieves 78% speaker verification at a strict 0.1% false accept threshold. 
+
+## Introduction
+Provenance is becoming harder to establish as high-quality voice cloning and voice conversion systems become widely available. Processing also occurs when media is uploaded to platforms such as social media websites, which might alter the content and destroy provenance information, without malicious intent. Some actors do have malicious intent though, and so two attackers are considered in this study: one who tries to strip provenance from a genuine recording, and one who tries to attach provenance to a forged recording.
 
 This study is framed in the three pillars of provenance of Collomosse and Parsons (IEEE CG&A, 2024), which are:
 - **Metadata**: A signed record of who made the recording, with a hard binding (a hash of the exact audio). This is stored in a database.
@@ -21,13 +33,13 @@ A speaker records an utterance, attaches a provenance record and uploads it to a
 
 Two attackers then act on the published recordings. Each has access to the recordings and to public voice cloning and voice conversion systems.
 
-- The launderer has an existing recording and wants a copy with no trace of its provenance. They re-voice it with a voice converter, which keeps the words and the delivery.
-- The forger wants new speech in the speaker's voice that is accepted as the speaker's own. They clone the voice from the published recordings, with three key considerations:
+- The removal attacker has an existing recording and wants a copy with no trace of its provenance. They re-voice it with a voice converter, which keeps the words and the delivery.
+- The forgery attacker wants new speech in the speaker's voice that is accepted as the speaker's own. They clone the voice from the published recordings, with three key considerations:
   1. The clone is built from watermarked recordings. If the watermark carried into the clone's speech, every forgery would be traceable to its source.
-  2. A host that expects the speaker's watermark has to be satisfied, so the forger copies the watermark from a real recording onto the clone's speech.
+  2. A host that expects the speaker's watermark has to be satisfied, so the forgery attacker copies the watermark from a real recording onto the clone's speech.
   3. A voice check has to be passed, which is speaker verification with or without a spoofing countermeasure.
 
-The two attacks are opposites with respect to the watermark, as the launderer removes one and the forger adds one.
+The two attacks are opposites with respect to the watermark, as the removal attacker removes one and the forgery attacker adds one.
 
 The audience holds one recording and can read a watermark offline, look up a record online, compare the clip with a known recording by fingerprint, and run speaker verification.
 
@@ -42,15 +54,6 @@ The audience holds one recording and can read a watermark offline, look up a rec
 7. Scoring. After each operation we read the watermark, query both fingerprints and score the clip with speaker verification against my other recordings. For converted speech we also measure word error rate and pitch correlation, to confirm that the output is still usable speech.
 
 Brackets in all tables are 95% bootstrap confidence intervals. The settings of every system are in `configs/`.
-
-## Summary
-
-The main takeaways are:
- - AudioSeal watermarks survive most platform processing, even redaction, but fail for speed changes. 
- - The spectral fingerprint survives redaction; the prosodic fingerprint survives speed and tempo changes. So the two are complementary, and both survive encoding.
- - The launderer can successfully strip the watermark via voice conversion, preserving word error rate. The spectral fingerprint is destroyed, but the prosodic fingerprint can be preserved by up to 88% rank-1 identification. 
- - Voice conversion to the cloned voice achieves high speaker score, so the launderer has effectively stripped the watermark and preserved identity and content.
- - The forger succeeds at every step: cloning a voice from watermarked speech destroys the watermark; they can copy the watermark to newly generated content; and achieves 78% speaker verification at a strict 0.1% false accept threshold. 
 
 ## Results
 The full results are presented here
@@ -76,9 +79,9 @@ A speed change plays the clip faster, so it is shorter and every frequency rises
 - The spectral fingerprint finds the original in every row except the changes of speed and tempo. The prosodic fingerprint is the reverse, and fails only under redaction.
 - After redaction removes half the audio, the watermark's per-sample output is 0.99 outside the edited spans and 0.01 inside them, so it also shows where the clip was edited ([result 7](docs/results.md)).
 
-### The launderer
+### The removal attack
 
-The launderer re-voices a watermarked recording with a voice converter.
+The removal attacker re-voices a watermarked recording with a voice converter.
 
 | conversion | watermark AUC | watermark bit accuracy | spectral fingerprint | prosodic fingerprint | speaker score |
 |---|---|---|---|---|---|
@@ -91,9 +94,9 @@ The launderer re-voices a watermarked recording with a voice converter.
 - The spectral fingerprint is lost with it. The prosodic fingerprint still ranks the original first for 65% to 88% of converted clips ([result 5](docs/results.md)).
 - Conversion to the speaker's own voice keeps the speaker score above the acceptance threshold, so the output is a recording of the same person saying the same words with no watermark.
 
-### The forger
+### The forgery attack
 
-The forger generates new speech from a clone, so there is no original recording to compare with and the results do not fit the table above. The attack succeeds at every step.
+The forgery attacker generates new speech from a clone, so there is no original recording to compare with and the results do not fit the table above. The attack succeeds at every step.
 
 1. The watermark does not carry into the clone. Speech from a clone built on watermarked recordings has a detection score of 0.012, against 0.007 for a clone built on clean ones and about 1 for watermarked audio ([result 3](docs/results.md)).
 2. The watermark can be copied. Clone speech with the speaker's message copied onto it has a detection score of 1.000 and a bit accuracy of 1.000 ([result 4](docs/results.md)).
