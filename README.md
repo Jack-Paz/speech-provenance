@@ -1,6 +1,6 @@
 # Speech provenance study
 
-Suppose a speaker publishes recordings of themself and wants listeners to be able to check where a recording came from. This is provenance: who made the recording and what processing has been applied to it. This study explains how metadata, fingerprinting and watermarking can be used for audio provenance, and what happens to these technologies under platform processing (compression, noise, speed change, and redaction) and adversarial attacks (voice cloning, voice conversion, watermark spoofing).
+Suppose a speaker publishes recordings of themself and wants listeners to be able to check where a recording came from. This is provenance: who made the recording and what processing has been applied to it. This study explains how metadata, fingerprinting and watermarking can be used for audio provenance, and what happens to these technologies under platform processing (compression, noise, speed change, and redaction) and adversarial attacks (voice cloning, voice conversion, watermark forgery).
 
 ## Summary
 
@@ -111,10 +111,6 @@ A host that checks only that a watermark is present accepts the forgery, and a h
 Audio watermarks such as AudioSeal which are embedded in the waveform are trivially stripped by voice conversion, which completely replaces this channel. A prosodic fingerprint remains, which could be used to trace the original recording. Voice cloning from text is good enough to fool speaker verification 78% of the time at a very strict threshold, and an open watermark can be trivially applied to any content, which one argument for why systems like Google's SynthID are closed-source.
 
 From these findings follow some general recommendations:
-
-<!-- Prosody survives, 
-
-No single signal held against both attackers. The watermark and the spectral fingerprint follow the waveform, so they survive platform processing and are lost when a system regenerates the audio. The prosodic fingerprint follows the delivery, so it survives regeneration. Speaker verification follows the voice, so it accepts a clone. -->
 
 For a platform that checks provenance:
 
